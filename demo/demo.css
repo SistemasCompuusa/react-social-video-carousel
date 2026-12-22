@@ -1,0 +1,106 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f5;
+  color: #18181b;
+}
+
+.demo-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.demo-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+}
+
+.demo-header p {
+  margin: 0 0 24px;
+  color: #52525b;
+}
+
+.demo-section {
+  margin-bottom: 48px;
+}
+
+.demo-section h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.demo-section-dark {
+  padding: 24px 16px;
+  border-radius: 20px;
+  background: #0b0b10;
+  color: #fff;
+}
+
+.demo-product {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.demo-product img {
+  flex: none;
+  border-radius: 8px;
+}
+
+.demo-product-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.demo-product-info strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.demo-product-button {
+  flex: none;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: #18181b;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.demo-modal-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.demo-dark {
+  --rsvc-card-bg: #1c1c24;
+  --rsvc-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  --rsvc-overlay-bg: rgba(20, 20, 28, 0.7);
+  --rsvc-overlay-color: #f4f4f5;
+  --rsvc-overlay-blur: 16px;
+  --rsvc-accent: #22d3ee;
+  --rsvc-arrow-bg: rgba(30, 30, 40, 0.95);
+  --rsvc-arrow-color: #fff;
+  --rsvc-dot-color: rgba(255, 255, 255, 0.25);
+}
+
+.demo-dark .demo-product-button {
+  background: #22d3ee;
+  color: #0b0b10;
+}
+
+.demo-dark-modal {
+  --rsvc-modal-backdrop: rgba(5, 5, 10, 0.88);
+  --rsvc-accent: #22d3ee;
+}
